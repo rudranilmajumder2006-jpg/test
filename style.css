@@ -1,0 +1,227 @@
+body{
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        }
+        /* This is the starting of navbar css */
+        nav{
+            height: 80px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+        }
+        #logo{
+            height: 80px;
+        }
+        #map{
+            height: 30px;
+        }
+        #SignIn{
+            height: 40px;
+            border-radius: 20px;
+            width: 100px;
+            margin-right: 20px;
+            margin-left: 50px;
+            background-color: white;
+        }
+
+
+        #SignIn:hover{
+              background-color: rgb(0, 0, 0);
+              color: white;
+        }
+        #Joinnow:hover{
+            background-color: rgb(126, 124, 124);
+         }
+        #Joinnow{
+            height: 40px;
+            border-radius: 20px;
+            width: 100px;
+            margin-right: 10px;
+            background-color: black;
+            color: white;
+            border: 0px;
+        }
+        #menu{
+            margin-left: 20px;
+            color: rgb(0, 0, 0);
+            text-decoration: none;
+            font-weight: bold;
+         }
+        #menu:hover{
+            color:#32462f ;
+        }
+        #rewards:hover{
+            color:#32462f ;
+        }
+        #giftcards:hover{
+            color:#32462f ;
+        }
+        #rewards{
+            margin-left: 20px;
+            color: rgb(0, 0, 0);
+            text-decoration: none;
+            font-weight: bold;
+        }
+        #giftcards{
+            margin-left: 20px;
+            color: rgb(0, 0, 0);
+            text-decoration: none;
+            font-weight: bold;
+        }
+        #map{
+            margin-right: 5px;
+        }
+         #findastore:hover{
+            color:#32462f ;
+        }
+         /* This is the ending of navbar css */
+
+
+        /* this is the starting of header css */
+         header{
+            height: 100px;
+            background-color:#32462f;
+            color: white;
+            text-align: center;
+            line-height: 100px;
+            font-size: larger;
+           
+         }
+
+        #Startanorder{
+            height: 40px;
+            width: 140px;
+            border-radius: 30px;
+            background-color:#32462f ;
+            color: white;
+            font-size:20px; 
+            border: 2px solid white;
+            margin-left: 10px;
+            
+        }
+        #Startanorder:hover{
+            background-color: #142d10 ;
+    
+}
+/* this is the starting of header css */
+           
+/* this is the starting of main css */
+
+.main{
+    display: flex;
+    flex-wrap: wrap;
+
+}
+
+#content1{
+    background-image: url("./proteinstarbucks.webp");
+    flex: 1;
+    height: 650px;
+    background-repeat: no-repeat;
+    background-size: cover; 
+    
+
+}
+#content2{
+    background-color: #5f4633;
+    flex: 1;
+}
+
+#content3{
+    background-color: #f7f0e4;
+    flex: 1;
+
+}
+
+#content4{
+    background-image: url("./content4starbucks.jpg");
+    flex: 1;
+    height: 500px;
+    background-repeat: no-repeat;
+    background-size: cover; 
+}
+#content5{
+     background-image: url("./content5starbucks.webp");
+    flex: 1;
+    height: 500px;
+    background-repeat: no-repeat;
+    background-size: cover; 
+}
+#content6{
+        background-color: #f8f0e5;
+    flex: 1;
+}
+#content7{
+            background-color: #32462f;
+    flex: 1;
+}
+#content8{
+    background-image: url("./content8starbucks.jpg");
+    flex: 1;
+    height: 650px;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+#content9{
+        background-image: url("./content9starbucks.jpg");
+    flex: 1;
+    height: 650px;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+#content10{
+    background-color: #32462f;
+    flex: 1;
+}
+
+.contentbutton{
+    height: 40px;
+    width: 120px;
+    border-radius: 20px;
+    margin-left:40%;
+    border: 1px solid white;
+    color: white;
+}
+#learnmore:hover{
+    background-color: #3c2a1e;
+}
+#learnmore{
+     background-color: #443022;
+
+}
+#viewthemenu:hover{
+    background-color:#fcedd8;
+}
+#viewthemenu{
+     background-color:#f8f0e5;
+     border-color: black;
+     color: black;
+
+}
+
+#joinorder:hover{
+    background-color:#fcedd8;
+}
+#joinorder{
+     background-color:#f8f0e5;
+     border-color: black;
+     color: black;     
+
+}
+#addtoorder:hover{
+    background-color:#142d10;
+}
+#addtoorder{
+     background-color:#32462f;
+
+}
+
+
+.logo{
+    height: 30px;
+    margin-top: 40px;
+}
+
+/* this is the starting of footer css */
+/* .AboutUs{
+    padding-top: 10px;
+} */
